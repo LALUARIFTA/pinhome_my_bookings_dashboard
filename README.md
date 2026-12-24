@@ -1,5 +1,7 @@
 # PinHome — My Bookings Dashboard
 
+[**Buka demo PinHome**](https://laluarifta.github.io/pinhome_my_bookings_dashboard/) untuk mencoba filter pemesanan dan simulasi tarif dengan data contoh.
+
 ![PinHome Dashboard Preview](image.png)
 
 Dashboard template untuk manajemen properti sewa jangka pendek (short-term rental): bookings, rate plans, apartments, smart pricing, dan support — semuanya dalam satu halaman.
