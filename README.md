@@ -1,5 +1,7 @@
 # PinHome — My Bookings Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 [**Buka demo PinHome**](https://laluarifta.github.io/pinhome_my_bookings_dashboard/) untuk mencoba filter pemesanan dan simulasi tarif dengan data contoh.
 
 ![PinHome Dashboard Preview](image.png)
